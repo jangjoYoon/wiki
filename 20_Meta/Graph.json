@@ -1,4 +1,21 @@
 {
-  "nodes": [],
-  "links": []
+  "nodes": [
+    {
+      "id": "proj-insta-growth-2026",
+      "label": "Instagram Growth Project",
+      "path": "10_Wiki/Projects/Instagram_Growth_Project.md"
+    },
+    {
+      "id": "skill-insta-auto-2026",
+      "label": "Instagram AI Automation",
+      "path": "10_Wiki/Skills/Instagram_AI_Automation.md"
+    }
+  ],
+  "links": [
+    {
+      "source": "skill-insta-auto-2026",
+      "target": "proj-insta-growth-2026",
+      "type": "related"
+    }
+  ]
 }
